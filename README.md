@@ -4,7 +4,7 @@ Este repositório tem como finalidade registrar uma atividade da minha última a
 
 # Parceria ajuda uma música a estourar? 
 
-Análise de 948 hits ndo Spotify 2023 com Python (pandas e Ploty). 
+Análise de 948 hits ndo Spotify 2023 com Python (pandas e Ploty) em uma base pública. 
 
 ##Gráficos: 
 Tendo em vista que não é possível exportar os arquivos com o gráfico, estamos anexando aqui. 
